@@ -101,6 +101,7 @@ This approach works by changing packets to scape filtering!
 ### OpenVpn Client
 - [Windows](https://openvpn.net/community-downloads/)
 - [Android](https://play.google.com/store/apps/details?id=de.blinkt.openvpn)
+- [Android: Mobile SSH](https://play.google.com/store/apps/details?id=io.github.mobile_ssh) - Imports self-contained `.ovpn` profiles for an OpenVPN server you supply.
 - [iOS](https://apps.apple.com/fr/app/openvpn-connect/id590379981)
 - [macOS](https://openvpn.net/client-connect-vpn-for-mac-os/)
 - [Linux](https://openvpn.net/cloud-docs/openvpn-3-client-for-linux/)
