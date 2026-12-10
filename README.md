@@ -129,6 +129,7 @@ This approach works by changing packets to scape filtering!
 
 - [oblivion: android](https://github.com/bepass-org/oblivion), [oblivion: Linux](https://github.com/bepass-org/oblivion-desktop), [oblivion: Windows](https://github.com/bepass-org/oblivion-desktop), [oblivion: mac](https://github.com/bepass-org/oblivion-desktop)
 - [HotaruNet: Android](https://github.com/OneForAllHub/HotaruNet/releases/latest), [HotaruNet: Windows](https://github.com/OneForAllHub/HotaruNet/releases/latest), [HotaruNet: Repository](https://github.com/OneForAllHub/HotaruNet) - Free, open-source, zero-config Android & Windows client with real bandwidth probing and auto-failover across VLESS REALITY, Cloudflare WARP, Hysteria 2, XHTTP, and WS+TLS.
+- [RahVPN: Android](https://github.com/godplayerat-debug/RahVPN/releases/tag/android-v0.10.5), [RahVPN: Windows](https://github.com/godplayerat-debug/RahVPN/releases/tag/windows-v0.10.5), [RahVPN: Repository](https://github.com/godplayerat-debug/RahVPN) - Free, open-source Android & Windows client with per-app and per-site split tunneling.
 
 # Free AntiFilter with user registration
 **[`^        back to top        ^`](#table-of-content)**
