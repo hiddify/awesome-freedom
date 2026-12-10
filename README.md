@@ -14,6 +14,7 @@ If you know more tools, please add it in issues or add a pull requests
   - [Client](#client)
     - [Clash](#clash)
     - [Caspian-BYOC](#caspian-byoc-wifi-gateway)
+    - [HacBox](#hacbox-sing-box-client)
     - [ServerLess](#serverless)
     - [Shadowsocks](#shadowsocks-client)
     - [Outline](#outline-client)
@@ -79,6 +80,9 @@ If you know more tools, please add it in issues or add a pull requests
 
 ### Caspian-BYOC (WiFi gateway)
 - [Caspian-BYOC](https://github.com/Iman/caspian) - Windows, macOS, Linux and Raspberry Pi. Paste one VLESS, VMess, Trojan, Shadowsocks or Hysteria2 link and the machine becomes a WiFi hotspot; every device that joins goes through the tunnel, no app on the phones. Persian-first panel, English available.
+
+### HacBox (sing-box Client)
+- [HacBox](https://github.com/hacrubin/HacBox) ([Releases](https://github.com/hacrubin/HacBox/releases)) - Open-source (GPL-3.0) cross-platform proxy client for Android, Windows, and macOS powered by `sing-box`. Supports VLESS (XHTTP/ECH), VMess, Shadowsocks/SSR, Trojan, Hysteria/Hysteria2, TUIC, NaiveProxy, MASQUE, Mieru, TrustTunnel, Juicity, WireGuard, OpenVPN, AnyTLS, ShadowTLS, visual Proxy Chains, Clash/Mihomo YAML & sing-box JSON imports, Windows driver-based per-app transparent proxy, and E2EE WebDAV sync.
 
 ### ServerLess!!! 
 This approach works by changing packets to scape filtering! 
