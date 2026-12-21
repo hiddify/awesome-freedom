@@ -24,6 +24,7 @@ If you know more tools, please add it in issues or add a pull requests
 - [List of VPS Provider](vps-providers.md)
 - [Free AntiFilter](#free-antifilter)
 - [Free AntiFilter with user registration](#free-antiFilter-with-user-registration)
+- [Access Iranian services from abroad](#access-iranian-services-from-abroad)
 
 # Telegram Proxy
  **[`^        back to top        ^`](#table-of-content)**
@@ -152,3 +153,9 @@ This approach works by changing packets to scape filtering!
 
 # Linux Tools
 - [Linux_Mirrors](https://github.com/RMNO21/Linux_Mirrors) - Cross‑distribution Linux mirror manager written to maintain package manager access during internet restrictions and blackouts.
+
+# Access Iranian services from abroad
+**[`^        back to top        ^`](#table-of-content)**
+Many Iranian banks, the Shaparak payment network and e-government portals refuse visitors with a non-Iranian IP address. This is the opposite problem to filtering: Iranians living abroad need an Iranian IP to reach them.
+- [Iran geoblock tracker](https://github.com/Lotin77/iran-geoblock-tracker) - Open data (CC BY 4.0) and MIT scripts: a weekly test of ~110 Iranian bank, payment and government sites from a Tehran server and a German server, showing which ones block foreign IPs. [Live table](https://irnebula.com/en/blog/geoblock)
+- [NebulaVPN](https://irnebula.com/en/) - Commercial (paid, with a limited free trial). Static Iranian IP from a server in Tehran over AmneziaWG. Android app on Google Play; iPhone, Windows and macOS via the free AmneziaVPN app.
