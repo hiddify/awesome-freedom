@@ -48,6 +48,9 @@ If you know more tools, please add it in issues or add a pull requests
 ### Outline
 - [Download](https://getoutline.org/fa/get-started/#step-1) - A secure socks5 proxy, designed to protect your Internet traffic. 
 - Compatible Clients `clash` `outline`
+### VLESS + Reality (Xray)
+- [VPNSmith VLESS Reality config generator](https://www.vpnsmith.com/en/tools/vless-reality-config-generator) - Free browser-based generator for an Xray VLESS + Reality server config and client link (UUID, x25519 keys, short ID, SNI). Nothing is sent to a server.
+- Compatible Clients `v2rayN` `sing-box` `hiddify`
 ### Softether
 - [Download](https://www.softether-download.com/en.aspx?product=softether) 
 - A simple vpn manager that supports many vpn protocol
