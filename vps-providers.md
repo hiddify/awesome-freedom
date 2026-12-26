@@ -98,3 +98,4 @@ In addition, we don't include a VPS provider here, if the price is higher than w
 | Khan Webhost | $3.00/mo | 2 | 4 | 1 | 40 SSD | US | 2 | ~ | [Order](https://khanwebhost.com/cart.php?a=confproduct&i=0) | Yes |
 | Kuroit | €3.00/mo | 1 | 1 | 1 | 15 SSD | Multi | 1 | ~ | [Order](https://www.kuroit.com/vps/) | Yes |
 | OuiHeberg | €7.00/mo | 4 | 2 | 1 | 45 NVMe | FR (Marseille);DE;NL;US | ? | KVM | [Order](https://www.ouiheberg.com/en/vps-linux) Own network AS208226, 3 Tbps Anti-DDoS, IPv4 + IPv6 | Yes |
+| NoctHost | $10/mo (hourly) | 1 | 1 | 1 | 25 NVMe | NL (Amsterdam);DE (Frankfurt);34 cities | 0.5 | KVM | [Order](https://nocthost.com/crypto-vps) EU-registered Nocthost OU (Estonia), AS218109, hourly prepaid billing | Yes (BTC, XMR, USDT, USDC) |
