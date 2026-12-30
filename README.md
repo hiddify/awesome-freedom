@@ -80,6 +80,9 @@ If you know more tools, please add it in issues or add a pull requests
 ### Caspian-BYOC (WiFi gateway)
 - [Caspian-BYOC](https://github.com/Iman/caspian) - Windows, macOS, Linux and Raspberry Pi. Paste one VLESS, VMess, Trojan, Shadowsocks or Hysteria2 link and the machine becomes a WiFi hotspot; every device that joins goes through the tunnel, no app on the phones. Persian-first panel, English available.
 
+### Ghostlane
+- [Ghostlane](https://github.com/ghostlane-project/ghostlane) - [iOS](https://apps.apple.com/app/ghostlane/id6795355210), [Android: Google Play](https://play.google.com/store/apps/details?id=org.proofkit.app), [Android: APK](https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-universal.apk), [Windows / macOS / Linux](https://github.com/ghostlane-project/ghostlane/releases/latest). Free and open source, no account. Takes VLESS (Reality, XHTTP), Hysteria2, Trojan, Shadowsocks and VMess from a link, a QR code or a subscription address. Persian interface available.
+
 ### ServerLess!!! 
 This approach works by changing packets to scape filtering! 
 - requirment: a working DNS over HTTPS (DoH) is needed. [setup a DoH server]()
